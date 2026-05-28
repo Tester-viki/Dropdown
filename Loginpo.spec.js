@@ -24,7 +24,13 @@ await page.screenshot({
         path: 'after-login.png',
         fullPage: true
     });
-
+    await page.click("//a[normalize-space()='Log out']");
+    
+     await page.screenshot({
+        path: 'closed-login.png',
+        fullPage: true
+    });
+    await page.waitForTimeout(3000);
     await page.close();
 
 });
